@@ -254,7 +254,7 @@ def offer_url(domain: str) -> str:
         "Acquisition timeline:\n\n"
         "Thank you."
     )
-    return f"mailto:hello@mzunguway.com?subject={subject}&body={body}"
+    return f"mailto:ayoub@mzunguway.com?subject={subject}&body={body}"
 
 
 def page_schema(domain: dict[str, object]) -> str:
@@ -565,7 +565,7 @@ def render(domain: dict[str, object]) -> str:
   <footer>
     <div class="wrap foot">
       <span>© <span data-current-year></span> MzunguWay. All rights reserved.</span>
-      <span><a href="mailto:hello@mzunguway.com">hello@mzunguway.com</a> · Domain Naming Studio</span>
+      <span><a href="mailto:ayoub@mzunguway.com">ayoub@mzunguway.com</a> · Domain Naming Studio</span>
     </div>
   </footer>
 

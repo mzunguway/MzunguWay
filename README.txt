@@ -68,3 +68,17 @@ Three highlighted names in one eleven-name catalogue; existing holdings unchange
 Contact forms compose an email locally; the visitor must send it from their mail
 application. No backend, delivery claim, analytics or third-party form service is
 introduced. The copy fallback remains available when no email app is configured.
+
+
+V15 — CONTACT AND ACQUISITION CORRECTIONS, 2026-10-03
+Production EN/FR/SW/JA pages are maintained as committed static HTML; the old
+generators and test_site.py target an obsolete inventory and must not regenerate
+the production pages. Run scripts/test_multilingual.py and node --check app.js.
+All contact routes now use ayoub@mzunguway.com. Contact submission opens the
+prepared email immediately, with a copy fallback; the visitor still sends it from
+their email app. The sender email field is optional. No delivery backend is
+claimed. All fourteen holdings appear in every contact domain selector.
+Private asking prices remain unchanged; no Afternic checkout is asserted for
+privately offered names. Product schema uses the visible USD asking prices and
+the existing social image. Current prices and acquisition terms need confirmation
+before agreement. No returns, shipping or customer-review policy is invented.

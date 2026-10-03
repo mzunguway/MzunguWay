@@ -118,14 +118,14 @@ if(form) {
     e.preventDefault(); if(!form.reportValidity())return;
     const data=new FormData(form);
     const fields=['domain','email','budget','message'];
-    const labels={domain:ui.domain_label,email:ui.email,budget:ui.budget,message:ui.message};
-    const message=fields.map(k=>labels[k]+': '+String(data.get(k)||'').trim()).join('\n\n');
+    const labels={domain:ui.domain_label||'Domain',email:ui.email||'Email',budget:ui.budget||'Offer',message:ui.message||'Message'};
+    const message=fields.filter(k=>String(data.get(k)||'').trim()).map(k=>labels[k]+': '+String(data.get(k)||'').trim()).join('\n\n');
     const subject=String(data.get('domain')).replace(/[\r\n]/g,' ').slice(0,250)+' — MzunguWay';
     document.getElementById('preparedMessage').value=message;
-    document.getElementById('sendEnquiry').href='mailto:hello@mzunguway.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(message);
+    document.getElementById('sendEnquiry').href='mailto:ayoub@mzunguway.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(message);
     document.getElementById('enquiryResult').hidden=false;
-    document.getElementById('enquiryStatus').textContent=ui.ready;
-    document.getElementById('enquiryResult').scrollIntoView({behavior:'smooth',block:'nearest'});
+    document.getElementById('enquiryStatus').textContent=ui.ready||'Send the email in your email app, or copy the message below and email ayoub@mzunguway.com.';
+    window.location.href=document.getElementById('sendEnquiry').href;
   });
   document.getElementById('copyEnquiry').addEventListener('click',async()=>{
     const text=document.getElementById('preparedMessage');
