@@ -26,6 +26,8 @@ const ui = (window.MW_UI || {})[lang] || {};
   if (!route.startsWith('/')) route = '/' + route;
   const hrefFor = code => {
     if (code === 'sw' && route.startsWith('/collections/')) return '/sw/';
+    // The naming studio exists in EN and FR only: SW and JA fall back to the English page.
+    if ((code === 'sw' || code === 'ja') && route.startsWith('/naming/')) return '/naming/';
     return code === 'en' ? route : '/' + code + (route === '/' ? '/' : route);
   };
   switcher.replaceChildren(...supported.map(({code,label}) => {

@@ -82,3 +82,18 @@ Private asking prices remain unchanged; no Afternic checkout is asserted for
 privately offered names. Product schema uses the visible USD asking prices and
 the existing social image. Current prices and acquisition terms need confirmation
 before agreement. No returns, shipping or customer-review policy is invented.
+
+
+V16 — PRICE GRID, PRIORAUTHAPI.COM AND NAVIGATION REPAIR, 2026-10-08
+New holding: PriorAuthAPI.com (Health Tech), static pages in EN/FR/SW/JA, home
+cards, contact lists and sitemap entries. Buy Now $1,495, offers from $495.
+Afternic Buy Now prices and "offers from" amounts follow the owner-approved grid
+of 8 October 2026 on every domain page, home card and Product schema.
+Bundle prices are unchanged and must be reviewed by the owner: several bundles
+now contain more names than the pairs they were priced for.
+Added /naming/ (English version of /fr/naming/) so the Japanese navigation, the
+French hreflang and the language switcher no longer point to a missing page.
+Every page now has the mobile menu toggle, the language switcher and the site
+script; bundle pages, Kiswahili pages and Japanese collections lacked them, so
+their menu could not open on phones. Validate with scripts/test_multilingual.py
+(22 routes per locale) and node --check app.js.
