@@ -97,3 +97,11 @@ Every page now has the mobile menu toggle, the language switcher and the site
 script; bundle pages, Kiswahili pages and Japanese collections lacked them, so
 their menu could not open on phones. Validate with scripts/test_multilingual.py
 (22 routes per locale) and node --check app.js.
+
+V16.1 — BUNDLE PRICES, 2026-10-09
+Owner decision: every bundle is priced at the sum of its current individual
+Buy Now prices minus 19 %. Bundle pages: The Agentic Rails $5,249, The Trust
+Shield $4,358, The Arabic Voice Hub $2,948, The Responsible Stack $3,309.
+Home-page pairs (FR/SW/JA show prices) use the same rule: Agent Payments
+$1,855, AI Agent Security $2,422, Arabic Voice $1,899, Synthetic Media & Voice
+$1,936, with the individual prices updated in the savings line.
