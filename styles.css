@@ -1216,6 +1216,8 @@ footer { padding: 28px 0 45px; color: var(--muted); font-size: .82rem; }
 
 @media (max-width: 620px) {
   .wrap { width: min(100% - 26px, 1160px); }
+  /* Match the 13px gutter so the closed mobile menu no longer widens the page. */
+  .navlinks { right: -13px; left: -13px; }
   .hero { padding-top: 28px; }
   .hero-copy { padding: 23px 20px; }
   .surface, .portfolio, .cta { border-radius: 25px; }
@@ -1231,6 +1233,7 @@ footer { padding: 28px 0 45px; color: var(--muted); font-size: .82rem; }
   .domain { min-height: auto; }
   .portfolio { padding: 20px; }
   .filters { flex-wrap: nowrap; overflow-x: auto; margin-right: -20px; padding-right: 20px; scrollbar-width: none; }
+  .wrap > .filters { margin-right: -13px; padding-right: 13px; }
   .filters::-webkit-scrollbar { display: none; }
   .filter { flex: 0 0 auto; }
   .faq-list summary { padding: 18px; }

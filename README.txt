@@ -105,3 +105,17 @@ Shield $4,358, The Arabic Voice Hub $2,948, The Responsible Stack $3,309.
 Home-page pairs (FR/SW/JA show prices) use the same rule: Agent Payments
 $1,855, AI Agent Security $2,422, Arabic Voice $1,899, Synthetic Media & Voice
 $1,936, with the individual prices updated in the savings line.
+
+V16.2 — ONE BUNDLE SERIES, 2026-10-09
+The home pages (EN/FR/SW/JA) now show the four official bundles (The Agentic
+Rails, The Trust Shield, The Responsible Stack, The Arabic Voice Hub) with
+their members, individual prices, bundle price and saving, and link to the
+bundle pages; the old home-page pairs are gone. FAQ answers, the English
+collection pages and the French domain-page bundle links follow the same
+series; related cards and bundle e-mail subjects use the official names, and
+the French bundle pages say "lot" like the rest of the French site. The
+Portfolio now lists all fifteen names, PriorAuthAPI.com included.
+Phones: the closed menu and the French filter strip no longer widen the page
+by 7 px (styles.css, max-width 620px).
+templates/home.html and scripts/generate_domain_pages.py are obsolete: running
+the generator would overwrite the current English home page.
