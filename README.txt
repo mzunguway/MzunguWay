@@ -119,3 +119,12 @@ Phones: the closed menu and the French filter strip no longer widen the page
 by 7 px (styles.css, max-width 620px).
 templates/home.html and scripts/generate_domain_pages.py are obsolete: running
 the generator would overwrite the current English home page.
+
+V17 — FASTER BUYING PATH, 2026-12-04
+Home cards (EN/FR/SW/JA) no longer show the "offers from" floor next to the
+Buy Now price. Afternic buttons now read "Buy on Afternic" (FR "Acheter sur
+Afternic", SW "Nunua kwenye Afternic", JA "Afternicで購入"). agentpaymentid.com,
+agentpaymentrisk.com and perfum.world are live on Afternic (verified 2026-12-04):
+their buttons, status chips, transaction facts and notes now point to Afternic,
+with "Make an offer" kept as the secondary action. Lease-to-own was set to up to
+12 months in Afternic; the site does not state monthly amounts.
